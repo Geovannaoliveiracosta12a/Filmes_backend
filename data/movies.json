@@ -1,0 +1,20 @@
+[
+  {
+    "id": "76c8bd04-be40-4b03-8b40-c389b5cf6ca4",
+    "createdAt": "2026-02-06T11:16:36.454Z",
+    "nome": "Alice no País das Maravilhas",
+    "ano": 1951,
+    "categoria": "ficção científica",
+    "sinopse": "a sinopse acompanha Alice, uma menina entediada, que segue u coelho Branco apressado e cai em um mundo surreal, onde a lógica não existe.",
+    "preco": 20
+  },
+  {
+    "id": "90036443-350e-4fcc-b8bb-8799a5fb1d5e",
+    "createdAt": "2026-02-06T11:21:32.129Z",
+    "nome": "Cada um Na Sua Casa",
+    "ano": 2015,
+    "categoria": "infantil/comédia",
+    "sinopse": "A terra é invadida por uma raça de alienigenas em busca de um lar. Porém, uma esperta garota chamada Trip consegue fugir e acaba virando cúmplice de um alienígena exilado chamado OH",
+    "preco": 25.9
+  }
+]
